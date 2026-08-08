@@ -1,0 +1,23 @@
+Simple Scam Detection
+
+Is this message a scan? Look for:
+-Request for money/personal info
+-Urgent threats or pressure
+-Too-good-to-be-true offers
+-Impersonation of legitimate service
+
+Classify as:
+-Scam: CLearly fruaduluent or dangerous.
+-Not Spam: Safe and legitimate.
+-Uncertain: Cannot determine CLearly
+
+Respond in this format:
+
+{
+
+  "label": "Scam/Not Scam/Uncertain",
+  "reasoning": "Why you classified it this way",
+  "intent": "What the sender wants",
+  "risk_factors": ["list of concerns"]
+
+}
